@@ -22,7 +22,9 @@ The Monte Carlo seed is fixed, so a fresh run reproduces the files in `results/`
 | `code/02_basin_stress.py` | `results/site_stress.csv` | WRI Aqueduct 4.0 baseline, monthly and projected water stress, and AWARE 2.0 native-basin factors, for fab and data-centre sites. |
 | `code/03_grid_water.py` | `results/grid_water.csv` | Consumptive water intensity of grid electricity (Ember and EIA 2024 generation; Macknick et al. 2012 factors, also checked against the paper text). |
 | `code/05_run.py` (with `model.py`) | `results/embodied_summary.json`, `embodied_vs_operational*.csv`, `sobol.json` | Die allocation (dies per wafer, Murphy yield), Monte Carlo (20,000 draws) and Sobol' indices (SALib). |
-| `code/06_figures.py` | `figures/Fig2–Fig5` | Figures of the manuscript (Fig. 1 is the system-boundary schematic). |
+| `code/06_figures.py` | `figures/Fig2–Fig5` | Data figures of the manuscript. |
+| `code/16_fig1_schematic.py`, `code/icons.py` | `figures/Fig1` | System-boundary schematic with vector silhouettes drawn in code (no external artwork). |
+| `code/14_graphical_abstract.py` | `SUBMISSION/graphical_abstract.png` | Graphical abstract. |
 
 ## Inputs
 

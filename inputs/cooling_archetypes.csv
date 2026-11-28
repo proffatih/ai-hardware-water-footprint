@@ -1,0 +1,4 @@
+archetype,wue_lo,wue_hi,basis
+dry,0.0,0.05,LBNL 2024: air-cooled/dry systems show minimal site WUE (humidification only); Microsoft Finland/Ireland 0.01-0.02 L/kWh (Li et al. 2023 Table)
+average,0.36,0.48,LBNL 2024: US average site WUE 0.36 L/kWh through 2023 and 0.45-0.48 after 2023
+evaporative,1.0,1.9,Li et al. 2023: Google global on-site about 1 L/kWh; Microsoft Arizona 1.63 and Indonesia 1.9 L/kWh

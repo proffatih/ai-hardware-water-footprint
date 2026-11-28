@@ -1,0 +1,18 @@
+site_id,role,operator,name,lat,lon,country_iso,note
+TW_HSINCHU,fab_logic,TSMC,Hsinchu Science Park,24.774,121.012,TWN,headquarters and advanced-node fabs
+TW_TAICHUNG,fab_logic,TSMC,Central Taiwan Science Park (Taichung),24.212,120.616,TWN,Fab 15 (7/6 nm class); coordinates OpenStreetMap Nominatim (S46)
+TW_TAINAN,fab_logic,TSMC,Southern Taiwan Science Park (Tainan),23.116,120.262,TWN,Fab 14/18 (5/4/3 nm class); coordinates OpenStreetMap Nominatim (S46)
+TW_ZHUNAN,fab_package,TSMC,Zhunan advanced packaging (AP6),24.713,120.908,TWN,CoWoS; coordinates OpenStreetMap Nominatim (S46)
+KR_ICHEON,fab_memory,SK hynix,Icheon campus,37.25,127.482,KOR,DRAM/HBM; coordinates OpenStreetMap Nominatim (S46)
+KR_CHEONGJU,fab_memory,SK hynix,Cheongju campus,36.648,127.428,KOR,DRAM/NAND/HBM packaging; coordinates OpenStreetMap Nominatim (S46)
+KR_HWASEONG,fab_memory,Samsung,Hwaseong campus,37.219,127.066,KOR,DRAM; coordinates OpenStreetMap Nominatim (S46)
+KR_PYEONGTAEK,fab_memory,Samsung,Pyeongtaek campus,37.036,127.06,KOR,DRAM; coordinates OpenStreetMap Nominatim (S46)
+JP_HIROSHIMA,fab_memory,Micron,Hiroshima (Higashihiroshima),34.387,132.683,JPN,DRAM/HBM; coordinates OpenStreetMap Nominatim (S46)
+TW_TAICHUNG_MU,fab_memory,Micron,Taichung (Houli),24.317,120.727,TWN,DRAM/HBM back end; coordinates OpenStreetMap Nominatim (S46)
+US_ASHBURN,datacenter,,Ashburn (Northern Virginia),39.044,-77.487,USA,state VA
+US_PHOENIX,datacenter,,Phoenix-Mesa (Arizona),33.415,-111.831,USA,state AZ
+US_COUNCILBLUFFS,datacenter,,Council Bluffs (Iowa),41.262,-95.861,USA,state IA
+IE_DUBLIN,datacenter,,Dublin,53.350,-6.260,IRL,
+SG_SINGAPORE,datacenter,,Singapore,1.350,103.820,SGP,
+FI_HAMINA,datacenter,,Hamina,60.570,27.198,FIN,
+TW_CHANGHUA,datacenter,,Changhua County,24.070,120.540,TWN,

@@ -1,0 +1,20 @@
+name,dist,lo,hi,unit,basis
+w_tsmc,uniform,9.468,10.0,m3 withdrawal per 12-inch-equivalent wafer,TSMC annual reports 2023-2024: total water usage / wafer shipments (results/fab_intensity.json)
+m_logic,uniform,1.0,1.6,-,assumption: leading-edge logic wafer relative to TSMC fleet-average wafer (more mask layers); no per-node disclosure
+m_int,uniform,0.2,0.5,-,assumption: passive silicon interposer wafer relative to fleet-average wafer (few mask layers)
+k_dram,uniform,0.5,1.5,-,assumption: DRAM wafer relative to TSMC fleet-average wafer; no per-wafer disclosure by memory makers
+d0,uniform,0.05,0.15,defects per cm2,assumption: mature leading-edge defect density range used in Murphy yield model
+y_dram,uniform,0.75,0.95,-,assumption: DRAM core and base die yield
+y_stack,uniform,0.6,0.9,-,assumption: HBM stack assembly yield
+y_int,uniform,0.9,0.99,-,assumption: interposer yield
+c_cons,uniform,0.140,0.255,consumption/withdrawal,SK hynix 2020-2023 and Micron CY22-FY25 disclosed ratios (results/fab_intensity.json)
+kwh_m3_dram,uniform,103.3,112.7,kWh per m3 withdrawal,SK hynix 2020-2023 electricity / withdrawal
+kwh_m3_logic,uniform,178.6,218.4,kWh per m3 withdrawal,TSMC 2024 electricity (renewable 3610 GWh at 14.1%) / water usage; +/-10%
+area_q,uniform,0,1,-,position within the reported range for undisclosed die/interposer areas
+grid_q,uniform,0,1,-,position within Macknick et al. (2012) min-median-max consumption factors
+fw_q,uniform,0,1,-,position within region-specific freshwater-cooling share range (inputs/grid_regions.csv)
+duty,uniform,0.375,0.85,-,LBNL 2024: AI server operational time 37.5-42.5% (inference) to 75-85% (training); rated power while operating
+pue,uniform,1.15,1.40,-,LBNL 2024: US average PUE 1.4 (2023) falling to 1.15-1.35 (2028)
+life,uniform,4.4,5.7,years,LBNL 2024 server lifetime assumption 4.4 to 5.7 years
+wue_q,uniform,0,1,-,position within cooling-archetype site WUE range
+int_q,uniform,0,1,-,position within the reported range for undisclosed interposer silicon area

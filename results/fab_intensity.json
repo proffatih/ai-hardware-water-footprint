@@ -1,0 +1,88 @@
+{
+  "tsmc": {
+    "2021": {
+      "total_water_usage": 82674982.0,
+      "unit_water": 119.7,
+      "wafer_shipments": 14.2,
+      "m3_per_wafer": 5.822181830985915,
+      "implied_layers": 48.63978137832845
+    },
+    "2022": {
+      "total_water_usage": 104681272.0,
+      "unit_water": 137.3,
+      "wafer_shipments": 15.3,
+      "m3_per_wafer": 6.841913202614379,
+      "implied_layers": 49.831851439289
+    },
+    "2023": {
+      "total_water_usage": 113610463.0,
+      "unit_water": 176.4,
+      "wafer_shipments": 12.0,
+      "m3_per_wafer": 9.467538583333333,
+      "implied_layers": 53.670853647014354
+    },
+    "2024": {
+      "total_water_usage": 129000000.0,
+      "unit_water": 161.0,
+      "wafer_shipments": 12.9,
+      "m3_per_wafer": 10.0,
+      "implied_layers": 62.11180124223603
+    }
+  },
+  "consumption_ratio": [
+    {
+      "company": "SK hynix",
+      "year": "2020",
+      "consumption_over_withdrawal": 0.14018701352974977
+    },
+    {
+      "company": "SK hynix",
+      "year": "2021",
+      "consumption_over_withdrawal": 0.17328874712100917
+    },
+    {
+      "company": "SK hynix",
+      "year": "2022",
+      "consumption_over_withdrawal": 0.18677164790082318
+    },
+    {
+      "company": "SK hynix",
+      "year": "2023",
+      "consumption_over_withdrawal": 0.1801817021436348
+    },
+    {
+      "company": "Micron",
+      "year": "CY22",
+      "consumption_over_withdrawal": 0.25010285244103125
+    },
+    {
+      "company": "Micron",
+      "year": "CY23",
+      "consumption_over_withdrawal": 0.25506786846699203
+    },
+    {
+      "company": "Micron",
+      "year": "FY24",
+      "consumption_over_withdrawal": 0.2514179643188615
+    },
+    {
+      "company": "Micron",
+      "year": "FY25",
+      "consumption_over_withdrawal": 0.24959295858655878
+    }
+  ],
+  "consumption_ratio_min": 0.14018701352974977,
+  "consumption_ratio_max": 0.25506786846699203,
+  "tsmc_electricity_gwh_2024": 25602.836879432627,
+  "tsmc_kwh_per_wafer_2024": 1984.7160371653201,
+  "tsmc_kwh_per_m3_2024": 198.471603716532,
+  "skhynix_kwh_per_m3": {
+    "2020": 103.29624405788016,
+    "2021": 105.24337711647988,
+    "2022": 108.23278603355459,
+    "2023": 112.72853549573901
+  },
+  "tsmc_m3_per_wafer_2024": 10.0,
+  "tsmc_m3_per_wafer_min": 5.822181830985915,
+  "tsmc_m3_per_wafer_max": 10.0
+}

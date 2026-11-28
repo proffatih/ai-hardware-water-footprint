@@ -1,0 +1,10 @@
+source_category,macknick_row,median_gal_per_MWh,min_gal_per_MWh,max_gal_per_MWh,thermal,match_text
+Coal,Coal tower generic,687,480,1100,1,"re:Coal\s+Tower\s+Generic\s+687\s+480\s+1100"
+Gas,Natural gas tower combined cycle,205,130,300,1,"re:Tower\s+Combined cycle\s+205\s+130\s+300"
+Nuclear,Nuclear tower generic,672,581,845,1,"re:Nuclear\s+Tower\s+Generic\s+672\s+581\s+845"
+Other fossil,Natural gas tower steam (proxy for oil and other fossil),826,662,1170,1,"re:Steam\s+826\s+662\s+1170"
+Bioenergy,Biopower tower steam,553,480,965,1,"re:Biopower\s+Tower\s+Steam\s+553\s+480\s+965"
+Other renewables,Geothermal tower flash,15,5,361,1,"re:Geothermal\s+Tower\s+Flash\s+15\s+5\s+361"
+Hydro,Hydropower in-stream and reservoir,4491,1425,18000,0,"re:Hydropower\s+N/A\s+In-stream and\s+4491\s+1425\s+18 000"
+Solar,Utility scale PV,1,0,5,0,"re:PV\s+N/A\s+Utility scale PV\s+1\s+0\s+5"
+Wind,Wind turbine,0,0,0,0,"re:Wind\s+N/A\s+Wind turbine\s+0\s+0\s+0"

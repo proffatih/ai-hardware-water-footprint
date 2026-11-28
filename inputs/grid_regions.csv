@@ -1,0 +1,10 @@
+region,source,code,freshwater_cooling_share_min,freshwater_cooling_share_max,note
+TWN,ember,TWN,0.1,0.5,coastal thermal fleet; seawater once-through cooling dominant (assumption)
+KOR,ember,KOR,0.1,0.5,coastal thermal fleet; seawater once-through cooling dominant (assumption)
+JPN,ember,JPN,0.1,0.5,coastal thermal fleet; seawater once-through cooling dominant (assumption)
+IRL,ember,IRL,0.3,0.8,mixed estuarine/inland (assumption)
+SGP,ember,SGP,0.0,0.2,island; seawater cooling (assumption)
+FIN,ember,FIN,0.2,0.6,coastal nuclear seawater-cooled (assumption)
+VA,eia,VA,0.5,1.0,inland US state (assumption)
+AZ,eia,AZ,0.7,1.0,arid inland US state (assumption)
+IA,eia,IA,0.5,1.0,inland US state (assumption)

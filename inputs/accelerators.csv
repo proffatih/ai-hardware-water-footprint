@@ -1,0 +1,22 @@
+accelerator,component,die_label,count,area_lo,area_hi,die_gbit,fab_site,grid_region,tdp_w,status,source_ids,note
+A100 SXM4,logic,GA100 (TSMC N7),1,826,826,0,TW_TAICHUNG,TWN,400,disclosed,S01;S02,
+A100 SXM4,interposer,CoWoS-S silicon interposer,1,1400,2700,0,TW_ZHUNAN,TWN,400,range,S25;S26;S49,area not disclosed; bounds = die footprint sum to CoWoS-S 3.3-reticle limit
+A100 SXM4,hbm_core,HBM2e 16Gb core die,40,100,110,16,KR_ICHEON,KOR,400,range,S02;S35;S51,5 active stacks x 8-high (6th site is a dummy spacer); supplier not confirmed
+A100 SXM4,hbm_base,HBM2e base die,5,100,110,0,KR_ICHEON,KOR,400,range,S35,one per stack; bounded by package footprint
+H100 SXM5,logic,GH100 (TSMC 4N),1,814,814,0,TW_TAINAN,TWN,700,disclosed,S04;S05;S28,
+H100 SXM5,interposer,CoWoS-S silicon interposer,1,1550,2700,0,TW_ZHUNAN,TWN,700,range,S25;S26;S48,area not disclosed
+H100 SXM5,hbm_core,HBM3 16Gb core die,40,100,121,16,KR_ICHEON,KOR,700,range,S08;S36;S39;S53b,5 stacks x 8-high; SK hynix
+H100 SXM5,hbm_base,HBM3 base die,5,100,121,0,KR_ICHEON,KOR,700,range,S36,one per stack
+H200 SXM,logic,GH100 (TSMC 4N),1,814,814,0,TW_TAINAN,TWN,700,disclosed,S04;S06,
+H200 SXM,interposer,CoWoS-S silicon interposer,1,1550,2700,0,TW_ZHUNAN,TWN,700,range,S25;S26,area not disclosed; CoWoS-S inferred from H100
+H200 SXM,hbm_core,HBM3E 24Gb core die,48,100,121,24,JP_HIROSHIMA,JPN,700,range,S06;S07;S33;S34;S53,6 stacks x 8-high; Micron (1-beta DRAM at Hiroshima)
+H200 SXM,hbm_base,HBM3E base die,6,100,121,0,JP_HIROSHIMA,JPN,700,range,S34,one per stack
+B200,logic,GB100 die (TSMC 4NP),2,800,858,0,TW_TAINAN,TWN,1000,range,S09;S10;S11;S13,two reticle-limited dies; area per die not disclosed
+B200,interposer,CoWoS-L (organic RDL with local silicon bridges),1,260,2900,0,TW_ZHUNAN,TWN,1000,range,S13;S25;S26,silicon area unknown; upper bound 3.5-reticle CoWoS-L; lower bound 10% (assumption: bridges only)
+B200,hbm_core,HBM3E 24Gb core die,64,100,121,24,KR_ICHEON,KOR,1000,range,S11;S14;S15;S34,8 stacks x 8-high; SK hynix (also Micron)
+B200,hbm_base,HBM3E base die,8,100,121,0,KR_ICHEON,KOR,1000,range,S34,one per stack
+MI300X,logic,XCD compute die (TSMC N5),8,110,115,0,TW_TAINAN,TWN,750,range,S16;S17;S20;S21,area from analyst/press; not vendor-stated
+MI300X,logic,IOD (TSMC N6),4,350,405,0,TW_TAICHUNG,TWN,750,range,S16;S17;S20;S22,area from analyst/press
+MI300X,interposer,CoWoS-S silicon interposer,1,2450,2900,0,TW_ZHUNAN,TWN,750,range,S24;S25;S26,area not disclosed
+MI300X,hbm_core,HBM3 16Gb core die,96,100,121,16,KR_PYEONGTAEK,KOR,750,range,S16;S23;S38,8 stacks x 12-high; Samsung
+MI300X,hbm_base,HBM3 base die,8,100,121,0,KR_PYEONGTAEK,KOR,750,range,S23,one per stack
